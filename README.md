@@ -1,4 +1,4 @@
-![Oncilla Midnight • steam-analyzer](docs/header.svg)
+![Steam Analyzer — Oncilla Digital Archive, illustrative cover](docs/brand/cover.jpg)
 
 # Steam Analyzer
 
