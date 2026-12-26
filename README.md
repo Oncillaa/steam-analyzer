@@ -1,4 +1,4 @@
-![Steam Analyzer — Oncilla Digital Archive, illustrative cover](docs/brand/cover.jpg)
+![Steam Analyzer · ONCILLA Night Lab](docs/brand/cover.jpg)
 
 # Steam Analyzer
 
